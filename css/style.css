@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    /* 1rem = 16px */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    line-height: 1.7;
+    padding: 2rem;
+}
+
+.headers {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.prep {
+    text-align: center;
+    color: #e67e22;
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+    letter-spacing: 0.1rem;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.8rem;
+    margin-bottom: 2rem;
+    display: block;
+}
+
+section {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border: 2px solid #ddd;
+    border-radius: 0.8rem;
+    background-color: #fafafa;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+}
+
+#list {
+    background-color: #fff8f0;
+}
+
+ul {
+    padding-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+}
+
+p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+#output {
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color: #eef7ff;
+    border-left: 5px solid #3498db;
+    border-radius: 0.5rem;
+}
+
+.intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+li:hover {
+    color: #d35400;
+    cursor: pointer;
+    transform: translateX(5px);
+    transition: 0.3s ease;
+}
+
+/* BOX MODEL EXPLANATION EXAMPLES */
+/* section {
+    
+        CONTENT
+        PADDING
+        BORDER
+        MARGIN
+    
+} */
+
+.prep {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+li {
+    font-size: 1em;
+}
+
+/* RESPONSIVENESS */
+
+/* TABLET */
+@media (max-width: 768px) {
+    body {
+        padding: 1rem;
+    }
+
+    .headers {
+        padding: 1.5rem;
+    }
+
+    .prep {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+    body {
+        padding: 0.5rem;
+    }
+
+    .headers {
+        padding: 1rem;
+    }
+
+    .prep {
+        font-size: 1.6rem;
+    }
+
+    p,
+    li {
+        font-size: 0.95rem;
+    }
+
+    section {
+        padding: 1rem;
+    }
+
+    img {
+        border-radius: 0.5rem;
+    }
+}
